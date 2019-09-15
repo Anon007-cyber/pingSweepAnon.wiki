@@ -1,7 +1,7 @@
 Welcome to the pingSweepAnon wiki!
 This Tool Basically create for ping-sweep technique 
 
-Installation 
+**Installation** 
 ============
  
 git clone https://github.com/Anon007-cyber/pingSweepAnon.git
